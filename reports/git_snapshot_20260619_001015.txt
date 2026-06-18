@@ -1,0 +1,14 @@
+Git-снимок проекта 
+Дата: 19.06.2026  0:10:15,51 
+ 
+?? 01_create_project_structure.bat
+?? 02_check_dev_environment.bat
+?? 03_backup_project.bat
+?? 04_run_python_project.bat
+?? 05_run_tests_and_report.bat
+?? 06_clean_project_cache.bat
+?? 07_collect_errors_from_logs.bat
+?? 08_git_snapshot.bat
+?? logs/
+?? reports/
+?? tests/
